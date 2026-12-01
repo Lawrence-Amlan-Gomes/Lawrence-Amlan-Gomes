@@ -76,8 +76,7 @@ Delivered 2 production projects: a company website (SEO-optimized) and a full e-
 |---|---|---|---|
 | **Seat Booking System for a Library** | Client booking app with an AI assistant that turns chat into a ready-to-pay reservation | Next.js · MongoDB · Gemini | [Case study](https://www.lawrenceamlangomes.com/case-study/library-seat-booking) |
 | **Online Store for a Local Retailer** | Cash-on-delivery storefront with an owner dashboard, served through Cloudflare | Next.js · MongoDB · Tailwind | [Case study](https://www.lawrenceamlangomes.com/case-study/online-store-local-retailer) |
-| **ShortStack** | URL shortener with instant redirects and click counting | Node.js · Express · PostgreSQL · Redis | [Live](https://shortstack.lawrenceamlangomes.com) · [GitHub](https://github.com/Lawrence-Amlan-Gomes/shortstack) |
-| **Expense Tracker** | Bank accounts, cash and monthly spending tracked in one place | Next.js · TypeScript · Tailwind | [Live](https://expense-tracker-bold.vercel.app/) · [GitHub](https://github.com/Lawrence-Amlan-Gomes/Expense-Tracker) |
+| **ShortStack** | URL shortener with instant redirects and click counting | Node.js · Express · PostgreSQL · Redis | [Live](https://shortstack-demo.vercel.app/) · [GitHub](https://github.com/Lawrence-Amlan-Gomes/shortstack) |
 
 ---
 
